@@ -68,7 +68,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Typed Text Effect
   const typedTextElement = document.querySelector(".typed-text")
-  const textArray = ["Computer Engineering Student", "AI/ML Enthusiast", "Data Science", "Circuit Designer"]
+  const textArray = ["Computer Engineering Student", "Digital design and verification", "Data Science", "Circuit Designer"]
   let textIndex = 0
 
   function typeText() {
