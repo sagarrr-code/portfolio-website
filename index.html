@@ -269,89 +269,143 @@
                     <button class="filter-btn" data-filter="hardware">Hardware</button>
                 </div>
                 <div class="projects-grid">
-                    <div class="project-card" data-category="embedded">
-                        <div class="project-image">
-                            <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" alt="Embedded System Project">
-                            <div class="project-overlay">
-                                <div class="project-links">
-                                    <a href="#" class="project-link"><i class="fas fa-eye"></i></a>
-                                    <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="project-content">
-                            <div class="project-tags">
-                                <span class="project-tag">Verilog design</span>
-                                <span class="project-tag">C</span>
-                                <span class="project-tag">FPGA</span>
-                            </div>
-                            <h3 class="project-title">Eight-Bit, Two-Function Calculator</h3>
-                            <p class="project-description">
-                                An 8-bit calculator with input processing, FSM-based control, addition/subtraction, result display, and multiplexed output.
-                            </p>
-                            <a href="https://github.com/sagarrr-code/8-Bit-Two-Function-Calculator/blob/main/README.md"
-   class="project-more"
-   target="_blank"
-   rel="noopener noreferrer">
-    Learn More <i class="fas fa-arrow-right"></i>
-</a>
-                            
-                        </div>
-                    </div>
                    
-<div class="project-card" data-category="hardware">
+<!-- ========== PROJECT 1: DIGITAL LOGIC I ========== -->
+<div class="project-card" data-category="embedded">
+
     <div class="project-image">
-        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
-             alt="FP16 Floating-Point Adder">
+        <img
+            src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+            alt="8-Bit Two-Function Calculator">
 
         <div class="project-overlay">
+            <div class="project-links">
 
-<div class="project-links">
-    <a href="https://github.com/sagarrr-code/8-Bit-Two-Function-Calculator/blob/main/README.md"
-       class="project-link"
-       target="_blank"
-       rel="noopener noreferrer"
-       title="View README">
-        <i class="fas fa-eye"></i>
-    </a>
+                <!-- Eye icon: DL1 README -->
+                <a
+                    href="https://github.com/sagarrr-code/8-Bit-Two-Function-Calculator/blob/main/README.md"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="View DL1 README">
+                    <i class="fas fa-eye"></i>
+                </a>
 
-    <a href="https://github.com/sagarrr-code/8-Bit-Two-Function-Calculator"
-       class="project-link"
-       target="_blank"
-       rel="noopener noreferrer"
-       title="View Source Code on GitHub">
-        <i class="fab fa-github"></i>
-    </a>
-</div>
+                <!-- GitHub icon: DL1 Repository -->
+                <a
+                    href="https://github.com/sagarrr-code/8-Bit-Two-Function-Calculator"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="View DL1 Source Code">
+                    <i class="fab fa-github"></i>
+                </a>
 
-            
+            </div>
         </div>
     </div>
 
     <div class="project-content">
+
         <div class="project-tags">
-            <span class="project-tag">FPGA</span>
             <span class="project-tag">SystemVerilog</span>
-            <span class="project-tag">Digital Design</span>
+            <span class="project-tag">FPGA</span>
+            <span class="project-tag">Digital Logic</span>
         </div>
 
-        <h3 class="project-title">IEEE 754 FP16 Floating-Point Adder</h3>
+        <h3 class="project-title">
+            Eight-Bit, Two-Function Calculator
+        </h3>
 
         <p class="project-description">
-            Designed and implemented a 16-bit IEEE 754 half-precision
-            floating-point adder in SystemVerilog on the DE10-Lite FPGA,
-            featuring exponent alignment, barrel shifting, mantissa
-            normalization, and rounding.
+            Designed and implemented an 8-bit signed calculator
+            on the Intel DE10-Lite FPGA, featuring addition,
+            subtraction, FSM-based control, 4x4 keypad input,
+            seven-segment display output, and overflow detection.
+            All 10 required test cases passed.
         </p>
 
-        <a href="https://github.com/sagarrr-code/IEEE754-FP16-Floating-Point-Adder/blob/main/README.md"
-           class="project-more"
-           target="_blank"
-           rel="noopener noreferrer">
+        <!-- Learn More: DL1 README -->
+        <a
+            href="https://github.com/sagarrr-code/8-Bit-Two-Function-Calculator/blob/main/README.md"
+            class="project-more"
+            target="_blank"
+            rel="noopener noreferrer">
             Learn More <i class="fas fa-arrow-right"></i>
         </a>
+
     </div>
 </div>
+
+
+<!-- ========== PROJECT 2: DIGITAL LOGIC II ========== -->
+<div class="project-card" data-category="fpga">
+
+    <div class="project-image">
+        <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80"
+            alt="IEEE 754 FP16 Floating-Point Adder">
+
+        <div class="project-overlay">
+            <div class="project-links">
+
+                <!-- Eye icon: DL2 README -->
+                <a
+                    href="https://github.com/sagarrr-code/IEEE754-FP16-Floating-Point-Adder/blob/main/README.md"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="View DL2 README">
+                    <i class="fas fa-eye"></i>
+                </a>
+
+                <!-- GitHub icon: DL2 Repository -->
+                <a
+                    href="https://github.com/sagarrr-code/IEEE754-FP16-Floating-Point-Adder"
+                    class="project-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="View DL2 Source Code">
+                    <i class="fab fa-github"></i>
+                </a>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="project-content">
+
+        <div class="project-tags">
+            <span class="project-tag">SystemVerilog</span>
+            <span class="project-tag">FPGA</span>
+            <span class="project-tag">IEEE 754 FP16</span>
+        </div>
+
+        <h3 class="project-title">
+            IEEE 754 FP16 Floating-Point Adder
+        </h3>
+
+        <p class="project-description">
+            Designed and implemented a 16-bit half-precision
+            floating-point adder on the Intel DE10-Lite FPGA.
+            Supports positive normalized operands and features
+            exponent alignment, barrel shifting, carry-lookahead
+            addition, mantissa normalization, and rounding.
+            Verified through Questa simulation.
+        </p>
+
+        <!-- Learn More: DL2 README -->
+        <a
+            href="https://github.com/sagarrr-code/IEEE754-FP16-Floating-Point-Adder/blob/main/README.md"
+            class="project-more"
+            target="_blank"
+            rel="noopener noreferrer">
+            Learn More <i class="fas fa-arrow-right"></i>
+        </a>
+
+    </div>
+</div>
+ 
 
                     <div class="project-card" data-category="software">
                         <div class="project-image">
